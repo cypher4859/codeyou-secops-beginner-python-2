@@ -172,7 +172,13 @@ The script must:
 
 ## 🧠 **Reflection Question**
 
-> Why might SOC analysts need to store or track system criticality and risk scores in automated scripts?
+Why might SOC analysts need to store or track system criticality and risk scores in automated scripts?
+
+SOC analysts use system criticality and risk scores in automated scripts because modern environments generate far more alerts and telemetry than analysts can manually review. By storing this information, scripts can prioritize which systems and events require immediate attention. For example, suspicious activity on a domain controller or financial server should be treated more urgently than the same activity on a low-priority test machine.
+
+Risk scoring also helps automate decision-making and reporting. Scripts can classify assets as low, medium, or high risk, generate standardized reports, trigger alerts, or escalate incidents automatically. This improves consistency across the SOC and reduces the chance of human error when analysts are handling large volumes of security data.
+
+Additionally, tracking criticality allows organizations to align cybersecurity operations with business impact. A compromised high-criticality asset could disrupt operations, expose sensitive information, or create regulatory issues, so automated scripts help ensure the most important systems receive the strongest monitoring and fastest response.
 
 ---
 
