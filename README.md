@@ -39,8 +39,8 @@ Start with some simple variable practice:
 # Week 2 – Working with Variables
 # Author: <Your Name>
 
-analyst_name = "Jordan"
-system_name = "workstation-01"
+analyst_name = "Jesse"
+system_name = "Nihil_1"
 criticality = "high"
 
 print("Analyst:", analyst_name)
